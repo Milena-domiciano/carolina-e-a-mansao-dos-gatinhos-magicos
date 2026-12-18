@@ -1,0 +1,30 @@
+{
+  "name": "Carolina e a Mansão dos Gatinhos Mágicos",
+  "short_name": "Mansão Mágica",
+  "description": "Explora a mansão e inventa histórias com a Carolina e os seus gatinhos.",
+  "lang": "pt-PT",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#553793",
+  "background_color": "#553793",
+  "categories": [
+    "games",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
